@@ -79,7 +79,7 @@ export function Footer() {
             </p>
           </div>
 
-          <div>
+          <div className="md:justify-self-end">
             <p className="label !text-paper/60">Explore</p>
             <ul className="mt-4 space-y-2.5">
               {nav.map((item) => (
