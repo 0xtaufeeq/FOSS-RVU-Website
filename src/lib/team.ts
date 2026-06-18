@@ -17,6 +17,7 @@ export type Member = {
  */
 export const team: Member[] = [
   { name: "Taufeeq Riyaz", role: "President", slug: "taufeeq-riyaz" },
+  { name: "Vishvesh K S", role: "President's bestie", slug: "" },
   { name: "Samarth Kadam", role: "Vice President", slug: "samarth-kadam" },
   { name: "Lavanya Sodhani", role: "Secretary", slug: "lavanya-sodhani" },
   { name: "Chandana D", role: "Joint Secretary", slug: "chandana-d" },
